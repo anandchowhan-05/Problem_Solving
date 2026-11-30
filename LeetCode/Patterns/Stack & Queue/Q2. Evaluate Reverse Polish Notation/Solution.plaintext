@@ -1,0 +1,19 @@
+                    st.push(x - y);
+                } 
+                else if (s.equals("*")) {
+                    st.push(x * y);
+                } 
+                else if (s.equals("/")) {
+                    st.push(x / y);
+                }
+
+            } else {
+                st.push(Integer.parseInt(s));
+            }
+        }
+
+        return st.pop();
+    }
+}
+                else if (s.equals("-")) {
+                } 
