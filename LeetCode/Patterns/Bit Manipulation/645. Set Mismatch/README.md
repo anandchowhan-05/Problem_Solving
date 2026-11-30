@@ -8,8 +8,8 @@
 Array, Hash Table, Bit Manipulation, Sorting
 
 ### 🚀 Performance
-- **Runtime:** 11 ms
-- **Memory:** 47.8 MB
+- **Runtime:** 12 ms
+- **Memory:** 46.9 MB
 
 ---
 
