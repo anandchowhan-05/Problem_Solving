@@ -1,0 +1,18 @@
+                }
+                    time[st.peek()] += y-prev;
+                }else{
+                    st.push(x);
+                    st.push(x);
+                if(st.isEmpty()){
+            if(str[1].equals("start")){
+            int y=Integer.parseInt(str[2]);
+            int x=Integer.parseInt(str[0]);
+            String[] str=log.split(":");
+        for(String log:logs){
+        int prev=0;
+        Stack<Integer> st=new Stack<>();
+        int[] time=new int[n];
+                prev = y;
+            }else if(str[1].equals("end")){
+                time[st.peek()] +=y-prev+1;
+                st.pop();
