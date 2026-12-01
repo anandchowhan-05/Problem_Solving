@@ -1,12 +1,19 @@
 class Solution {
     public int nthUglyNumber(int n, int a, int b, int c) {
-        int[] arr=new int[1000000];
-        int k=0;
-        for(int i=1;i<1000000;i++){
+        HashSet<Integer> set=new HashSet<>();
+        for(int i=2;i<=100000;i++){
             if(i%a==0 || i%b==0 || i%c==0){
-                arr[k++]=i;
+               set.add(i);
             }
         }
-        return arr[n-1];
+        int res=0;
+        int cnt=0;
+        for(int ele:set){
+            cnt++;
+            if(n==cnt){
+                res=ele;
+            }
+        }
+        return res;
     }
 }
