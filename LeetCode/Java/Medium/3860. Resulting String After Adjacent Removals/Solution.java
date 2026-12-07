@@ -18,6 +18,6 @@ class Solution {
         for(int ele:st){
             rev += (char)('a' + ele);
         }
-       return new StringBuilder(rev).toString();
+       return rev;
     }
 }
