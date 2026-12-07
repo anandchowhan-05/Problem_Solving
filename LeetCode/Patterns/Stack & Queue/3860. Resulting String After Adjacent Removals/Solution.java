@@ -14,10 +14,12 @@ class Solution {
                 st.push(x);
             }
         }
-        String rev="";
-        for(int ele:st){
-            rev += (char)('a' + ele);
+        StringBuilder sb = new StringBuilder();
+
+        for(int ele : st){
+            sb.append((char)('a' + ele));
         }
-       return rev;
+
+        return sb.toString();
     }
 }
