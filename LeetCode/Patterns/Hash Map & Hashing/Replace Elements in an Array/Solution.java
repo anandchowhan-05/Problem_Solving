@@ -5,11 +5,9 @@ class Solution {
             list.add(nums[i]);
         }
         for(int i=0;i<operations.length;i++){
-            if(list.contains(operations[i][0])){
-                int idx = list.indexOf(operations[i][0]);
-                nums[idx]=operations[i][1];
-                list.set(list.indexOf(operations[i][0]),operations[i][1]);
-            }
+            int idx = list.indexOf(operations[i][0]);
+            nums[idx]=operations[i][1];
+            list.set(idx,operations[i][1]);
         }
         return nums;
     }
