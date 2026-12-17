@@ -5,8 +5,8 @@
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
 ### 🚀 Performance
-- **Runtime:** 2 ms
-- **Memory:** 45.7 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
