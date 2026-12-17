@@ -8,7 +8,7 @@ class Solution {
                 long ans = (long)(spells[i]*potions[j]);
                 if(ans >= success) cnt++;
             }
-            res[b++]=cnt;
+            res[i]=cnt;
         }
         return res;
     }
