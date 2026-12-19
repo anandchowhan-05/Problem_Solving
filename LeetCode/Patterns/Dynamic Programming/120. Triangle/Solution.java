@@ -5,27 +5,22 @@ class Solution {
 
         int[][] dp = new int[n][n];
 
-        for(int[] row : dp) {
-            Arrays.fill(row, -1);
+        for(int j = 0; j < n; j++) {
+            dp[n-1][j] = triangle.get(n-1).get(j);
         }
 
-        return solve(0, 0, triangle, dp);
-    }
+        for(int i = n-2; i >= 0; i--) {
 
-    public int solve(int i, int j, List<List<Integer>> triangle, int[][] dp) {
+            for(int j = i; j >= 0; j--) {
 
-        if(i == triangle.size()-1) {
-            return triangle.get(i).get(j);
+                int down = dp[i+1][j];
+
+                int diagonal = dp[i+1][j+1];
+
+                dp[i][j] = triangle.get(i).get(j) + Math.min(down, diagonal);
+            }
         }
 
-        if(dp[i][j] != -1) {
-            return dp[i][j];
-        }
-
-        int down = solve(i+1, j, triangle, dp);
-
-        int diagonal = solve(i+1, j+1, triangle, dp);
-
-        return dp[i][j] = triangle.get(i).get(j) + Math.min(down, diagonal);
+        return dp[0][0];
     }
 }
