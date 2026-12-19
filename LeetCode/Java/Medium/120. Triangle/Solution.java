@@ -1,20 +1,31 @@
 class Solution {
     public int minimumTotal(List<List<Integer>> triangle) {
-        int ans = triangle.get(0).get(0);
-        int min=0;
-        int j=0;
-        for(int i=0;i<triangle.size()-1;i++){
-            if(triangle.get(i+1).get(j) >= triangle.get(i+1).get(j+1)){
-                min = triangle.get(i+1).get(j+1);
-                ans += min;
-                j=j+1;  
-            }else{
-                min = triangle.get(i+1).get(j);
-                ans += min;  
-            }
-            // min = Math.min(triangle.get(i+1).get(j),triangle.get(i+1).get(j+1));
-            // ans += min;
+
+        int n = triangle.size();
+
+        int[][] dp = new int[n][n];
+
+        for(int[] row : dp) {
+            Arrays.fill(row, -1);
         }
-        return ans;
+
+        return solve(0, 0, triangle, dp);
+    }
+
+    public int solve(int i, int j, List<List<Integer>> triangle, int[][] dp) {
+
+        if(i == triangle.size()-1) {
+            return triangle.get(i).get(j);
+        }
+
+        if(dp[i][j] != -1) {
+            return dp[i][j];
+        }
+
+        int down = solve(i+1, j, triangle, dp);
+
+        int diagonal = solve(i+1, j+1, triangle, dp);
+
+        return dp[i][j] = triangle.get(i).get(j) + Math.min(down, diagonal);
     }
 }
