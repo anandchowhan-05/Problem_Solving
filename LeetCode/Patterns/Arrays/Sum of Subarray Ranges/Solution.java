@@ -1,6 +1,6 @@
 class Solution {
     public long subArrayRanges(int[] nums) {
-        l sum=0;
+        long sum=0;
         for(int i=0;i<nums.length;i++){
             int min=Integer.MAX_VALUE;
             int max= Integer.MIN_VALUE;
@@ -8,7 +8,7 @@ class Solution {
                 min = Integer.min(min,nums[j]);
                 max = Integer.max(max,nums[j]);
                 
-                sum += (max-min);
+                sum += (long)(max-min);
             }
         }
         return sum;
