@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 16 / 238 (6.7%)
+- **Completed:** 17 / 238 (7.1%)
 
 ---
 
@@ -163,7 +163,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ### 📂 PART  1: STRING BASICS & CHARACTER MANIP
 - [ ] Defanging an IP Address
-- [ ] Score of a String
+- [x] [Score of a String](./Java/Easy/Score of a String/)
 - [ ] Reverse String
 - [ ] Truncate Sentence
 - [ ] To Lower Case
