@@ -1,12 +1,13 @@
 class Solution {
     public int longestSubsequence(int[] nums) {
-        HashSet<Integer> set=new HashSet<>();
+        int cnt=0;
         int sum=0;
         for(int ele:nums){
-            set.add(ele);
-            sum = sum^ele; 
+            sum = sum^ele;
+            if(ele==0) cnt++; 
         }
         if(sum != 0) return nums.length;
+        if(cnt==nums.length) return 0;
         return nums.length-1;
     }
 }
