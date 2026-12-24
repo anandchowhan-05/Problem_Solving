@@ -7,14 +7,6 @@ class Solution {
             sum = sum^ele; 
         }
         if(sum != 0) return nums.length;
-        int xor=0;
-        int count=0;
-        for(int ele:set){
-            if((xor ^ ele) != 0){ 
-                xor = xor ^ ele;
-                count++;
-            }
-        }
-        return count;
+        return nums.length-1;
     }
 }
