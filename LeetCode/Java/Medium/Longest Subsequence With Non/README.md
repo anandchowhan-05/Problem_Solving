@@ -1,6 +1,6 @@
 # 📝 Longest Subsequence With Non (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/longest-subsequence-with-non-zero-bitwise-xor)
+🔗 [Problem Link](https://leetcode.com/problems/longest-subsequence-with-non-zero-bitwise-xor/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
