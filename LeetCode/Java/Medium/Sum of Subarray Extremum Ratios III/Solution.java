@@ -12,6 +12,7 @@ class Solution {
                 cnt = 1;
             }
         }
+        ans += ((cnt-1)*cnt)/2;
         return ans;
     }
 }
