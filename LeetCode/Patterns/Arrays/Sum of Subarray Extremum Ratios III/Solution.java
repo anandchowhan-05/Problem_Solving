@@ -1,8 +1,8 @@
 class Solution {
     public long extremumRatioSum(int[] nums) {
         int n=nums.length;
-        lon ans=1;
-        int cnt=1;
+        long ans=1;
+        long cnt=1;
         for(int i=1;i<n;i++){
             ans ++;
             if(nums[i]==nums[i-1]){
