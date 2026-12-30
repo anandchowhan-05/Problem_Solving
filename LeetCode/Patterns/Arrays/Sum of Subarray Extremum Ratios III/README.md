@@ -1,6 +1,6 @@
 # 📝 Sum of Subarray Extremum Ratios III (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-iii)
+🔗 [Problem Link](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-iii/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
 

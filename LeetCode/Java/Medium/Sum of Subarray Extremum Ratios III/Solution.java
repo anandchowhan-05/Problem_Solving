@@ -10,8 +10,7 @@ class Solution {
                     min=Math.min(min,nums[k]);
                     max=Math.max(max,nums[k]);
                 }
-                ans += (min/max);
-            }
+                ans 
         }
         return ans;
     }
